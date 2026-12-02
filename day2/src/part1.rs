@@ -6,7 +6,7 @@ pub fn part1() {
     let mut moves = 0;
     let mut current = 0;
     for letter in input {
-        while true {
+        loop {
             current += 1;
             if current > roygbv.len() - 1 {
                 current = 0;
