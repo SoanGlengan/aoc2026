@@ -9,7 +9,7 @@ pub fn part2() {
             .position(|&x| x == *a)
             .cmp(&backwards.iter().position(|&y| y == *b))
     });
-    println!("{:?}", input);
+    dbg!((input.len() * 6 - 5));
     let mut moves = 0;
     let mut current = 0;
     for letter in input {
@@ -21,7 +21,7 @@ pub fn part2() {
             let check = roygbv[current];
             if letter == check {
                 moves += 1;
-                println!("we found the letter {letter}");
+                // println!("we found the letter {letter}");
 
                 break;
             } else {

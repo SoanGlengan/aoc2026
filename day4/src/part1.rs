@@ -11,7 +11,18 @@ pub fn part1() {
             if color == &'?' {
                 continue;
             }
-            let test = 
+
+            test(&Vec::from(['v', 'y']), &barcode)
+        }
+    }
+    fn test(sequence: &Vec<char>, line: &Vec<char>) -> bool {
+        let sequence = sequence.repeat(line.len() / sequence.len());
+        for (x, bar) in line.iter().enumerate() {
+            if bar != sequence[x] && bar != '?' {
+                return false;
+            } else {
+                continue;
+            }
         }
     }
 }
